@@ -1,7 +1,7 @@
 import pytest
 
 
-@pytest.mark.parametrize("path", ["/", "/register", "/login", "/terms"])
+@pytest.mark.parametrize("path", ["/", "/register", "/login", "/terms", "/privacy"])
 def test_page_renders(client, path):
     response = client.get(path)
     assert response.status_code == 200
@@ -22,6 +22,23 @@ def test_terms_page_has_required_sections(client):
 
 def test_footer_links_to_terms(client):
     assert b'href="/terms"' in client.get("/").data
+
+
+def test_privacy_page_has_required_sections(client):
+    html = client.get("/privacy").data.decode()
+    for heading in [
+        "Information We Collect",
+        "How We Use Your Information",
+        "Data Sharing",
+        "Data Security and Retention",
+        "Your Rights",
+        "Changes to This Policy",
+    ]:
+        assert heading in html
+
+
+def test_footer_links_to_privacy(client):
+    assert b'href="/privacy"' in client.get("/").data
 
 
 @pytest.mark.parametrize(
