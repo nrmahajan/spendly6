@@ -27,12 +27,13 @@ def test_footer_links_to_terms(client):
 def test_privacy_page_has_required_sections(client):
     html = client.get("/privacy").data.decode()
     for heading in [
-        "Information We Collect",
-        "How We Use Your Information",
-        "Data Sharing",
-        "Data Security and Retention",
+        "Data We Collect",
+        "How We Use Your Data",
+        "Data Storage",
+        "Third Party Services",
         "Your Rights",
         "Changes to This Policy",
+        "Contact Us",
     ]:
         assert heading in html
 
