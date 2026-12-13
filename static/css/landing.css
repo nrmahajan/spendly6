@@ -1,15 +1,15 @@
 /* Landing page hero */
 
-.hx { background: var(--accent); color: var(--paper); text-align: left; padding: 5rem max(2rem, calc((100% - var(--max-width)) / 2 + 2rem)); display: grid; grid-template-columns: 1.15fr 1fr; gap: 4rem; align-items: center; }
+.hx { background: var(--accent); color: var(--paper); text-align: center; padding: 5rem 2rem; display: grid; grid-template-columns: 1fr; gap: 3rem; justify-items: center; }
 .hx-badge { display: inline-block; border: 1px solid rgba(247,246,243,.25); border-radius: 999px; padding: .35rem .9rem; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
 .hx h1 { font-family: var(--font-display); font-size: clamp(2.4rem, 5.4vw, 4.25rem); line-height: 1.1; letter-spacing: -.02em; margin: 1.25rem 0 1rem; }
 .hx h1 em { color: #e3a84f; }
-.hx-sub { max-width: 520px; margin: 0 0 2rem; line-height: 1.7; color: rgba(247,246,243,.75); }
-.hx-actions { display: flex; flex-wrap: wrap; gap: 1rem; }
+.hx-sub { max-width: 520px; margin: 0 auto 2rem;line-height: 1.7; color: rgba(247,246,243,.75); }
+.hx-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
 .hx .btn-primary { background: var(--paper); color: var(--accent); font-weight: 700; }
 .hx .btn-ghost { color: var(--paper); border-color: rgba(247,246,243,.35); }
 
-.hx-panel { width: 100%; max-width: 460px; justify-self: end;background: var(--paper-card); color: var(--ink); text-align: left; border-radius: var(--radius-lg); box-shadow: 0 10px 50px rgba(0,0,0,.2); }
+.hx-panel { width: 100%; max-width: 460px; background: var(--paper-card); color: var(--ink); text-align: left; border-radius: var(--radius-lg); box-shadow: 0 10px 50px rgba(0,0,0,.2); }
 .hx-col { padding: 2rem 2.25rem; }
 .hx-label { font-size: .75rem; font-weight: 600; color: var(--ink-muted); text-transform: uppercase; letter-spacing: .06em; }
 .hx-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
@@ -26,9 +26,6 @@
 .hx-transport { background: #8b5e83; }
 
 @media (max-width: 900px) {
-    .hx { grid-template-columns: 1fr; gap: 2.5rem; padding: 3rem 1rem; text-align: center; }
-    .hx-sub { margin: 0 auto 2rem; }
-    .hx-actions { justify-content: center; }
-    .hx-panel { justify-self: center; }
+    .hx { gap: 2.5rem; padding: 3rem 1rem; }
     .hx-col { padding: 1.5rem; }
 }
