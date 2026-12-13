@@ -10,62 +10,44 @@
 
 <section class="hx">
     <div class="hx-text">
-        <div class="hx-badge">Personal Finance Tracker</div>
-        <h1>Know where your <em>money goes</em></h1>
-        <p class="hx-sub">Log expenses, understand your spending patterns, and take control of your financial life — one transaction at a time.</p>
+        <div class="hx-badge">Free to use. No credit card needed</div>
+        <h1>Track every rupee.<br><em>Know where it goes.</em></h1>
+        <p class="hx-sub">Spendly helps you to log expenses, spot patterns, and stay on the budget — without the spreadsheet headache.</p>
         <div class="hx-actions">
-            <a href="{{ url_for('register') }}" class="btn-primary">Start tracking free</a>
-            <a href="{{ url_for('login') }}" class="btn-ghost">Sign in</a>
+            <a href="{{ url_for('register') }}" class="btn-primary">Create free account</a>
+            <a href="{{ url_for('login') }}" class="btn-ghost">See how it works</a>
         </div>
     </div>
+    <div class="hx-visual">
     <div class="hx-panel">
         <div class="hx-col">
-            <div class="hx-head">
-                <div class="hx-label">Spent this month</div>
-                <span class="hx-example">Example</span>
+            <div class="hx-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
             </div>
-            <div class="hx-total">₹11,550</div>
-            <div class="hx-stack">
-                <span class="hx-bills" style="flex: 4500"></span>
-                <span class="hx-food" style="flex: 3200"></span>
-                <span class="hx-health" style="flex: 2050"></span>
-                <span class="hx-transport" style="flex: 1800"></span>
+            <div class="hx-blocks">
+                <div class="hx-block">
+                    <div class="hx-label">This Month</div>
+                    <div class="hx-figure">18,240</div>
+                    <div class="hx-change">+12% vs last</div>
+                </div>
+                <div class="hx-block">
+                    <div class="hx-label">Budget left</div>
+                    <div class="hx-figure">6,760</div>
+                    <div class="hx-change">43% remaining</div>
+                </div>
+                <div class="hx-block">
+                    <div class="hx-label">Transactions</div>
+                    <div class="hx-figure">34</div>
+                    <div class="hx-change">this month</div>
+                </div>
             </div>
-            <div class="hx-legend">
-                <div><span><i class="hx-bills"></i>Bills</span><b>₹4,500</b></div>
-                <div><span><i class="hx-food"></i>Food</span><b>₹3,200</b></div>
-                <div><span><i class="hx-health"></i>Health</span><b>₹2,050</b></div>
-                <div><span><i class="hx-transport"></i>Transport</span><b>₹1,800</b></div>
+            <div class="hx-lower">
+                <div class="hx-row"><span>Food</span><div class="hx-track"><div class="hx-fill hx-fill-food" style="width: 35%"></div></div></div>
+                <div class="hx-row"><span>Travel</span><div class="hx-track"><div class="hx-fill hx-fill-travel" style="width: 20%"></div></div></div>
+                <div class="hx-row"><span>Bills</span><div class="hx-track"><div class="hx-fill hx-fill-bills" style="width: 45%"></div></div></div>
             </div>
         </div>
     </div>
-</section>
-
-<section class="features">
-    <div class="features-inner">
-        <div class="feature-card">
-            <div class="feature-icon">₹</div>
-            <h3 class="feature-title">Log expenses instantly</h3>
-            <p class="feature-body">Add any expense in seconds. Category, amount, date, description — all in one simple form.</p>
-        </div>
-        <div class="feature-card">
-            <div class="feature-icon">◎</div>
-            <h3 class="feature-title">Understand your patterns</h3>
-            <p class="feature-body">See exactly where your money goes with category breakdowns and monthly summaries.</p>
-        </div>
-        <div class="feature-card">
-            <div class="feature-icon">◷</div>
-            <h3 class="feature-title">Filter by time period</h3>
-            <p class="feature-body">View your spending for any date range — last week, last month, or a custom period.</p>
-        </div>
-    </div>
-</section>
-
-<section class="cta-section">
-    <div class="cta-inner">
-        <h2 class="cta-title">Ready to take control?</h2>
-        <p class="cta-body">Join thousands of people who track their expenses with Spendly.</p>
-        <a href="{{ url_for('register') }}" class="btn-primary">Create free account</a>
     </div>
 </section>
 
